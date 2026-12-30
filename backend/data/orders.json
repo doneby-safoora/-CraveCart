@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "954cbb9b-d40d-4d9f-ad14-897ead09b50b",
+    "customerName": "saff",
+    "address": "mlrit girls hostel",
+    "phone": "1234567898",
+    "items": [
+      {
+        "foodId": "f4",
+        "name": "Creamy White Pasta",
+        "price": 219,
+        "quantity": 1,
+        "image": "/images/pasta.jpg"
+      },
+      {
+        "foodId": "f1",
+        "name": "Paneer Tikka Wrap",
+        "price": 159,
+        "quantity": 1,
+        "image": "/images/paneer-wrap.jpg"
+      }
+    ],
+    "total": 378,
+    "status": "Received",
+    "createdAt": "2026-12-30T04:54:17.143Z"
+  }
+]

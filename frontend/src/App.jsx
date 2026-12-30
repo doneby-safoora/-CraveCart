@@ -12,8 +12,7 @@ import {
 } from "lucide-react";
 import "./style.css";
 
-const API = "http://localhost:5000/api";
-
+const API = `${import.meta.env.VITE_API_URL}/api`;
 const money = (n) => `₹${Number(n).toFixed(0)}`;
 
 const DEFAULT_IMAGE = "/images/food-placeholder.jpg";
